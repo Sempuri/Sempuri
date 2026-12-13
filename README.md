@@ -1,4 +1,8 @@
-## Hi there 👋
+## Halloo! 👋 Welcome! 🎉
+
+I'm **Rei** (aka Sempuri). I work in web development and e-commerce, and I use this space to experiment, learn, and build things at my own pace.
+
+Outside of the screen, I'm usually playing acoustic guitar, writing songs, gaming, or tinkering with retro handhelds 😂
 
 <!--
 **Sempuri/Sempuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +18,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
